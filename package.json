@@ -1,0 +1,18 @@
+{
+  "name": "virtualai",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.9.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:desktop": "npm --workspace apps/desktop run dev",
+    "build:desktop": "npm --workspace apps/desktop run build",
+    "typecheck:desktop": "npm --workspace apps/desktop run typecheck",
+    "dev:runtime": "python -m uvicorn app.main:app --host 127.0.0.1 --port 8765 --reload --app-dir services/runtime",
+    "verify:runtime": "python -m unittest discover -s services/runtime/tests",
+    "verify:python": "python -m compileall services/runtime research/tiny-core"
+  }
+}

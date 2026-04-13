@@ -1,0 +1,5 @@
+{"task":"conversation","text":"<user>Hello there.</user><assistant>Hello. I am a thin local assistant with memory and tool awareness.</assistant>"}
+{"task":"memory","text":"<user>Remember that I prefer offline tools.</user><assistant>Stored preference: offline tools.</assistant>"}
+{"task":"tool-choice","text":"<user>Search the workspace for notes.txt</user><assistant>{\"tool\":\"filesystem.search\",\"input\":{\"pattern\":\"notes.txt\"}}</assistant>"}
+{"task":"tool-choice","text":"<user>Run PowerShell command \"Get-Date\"</user><assistant>{\"tool\":\"powershell.exec\",\"input\":{\"command\":\"Get-Date\"}}</assistant>"}
+{"task":"formatting","text":"<user>Return a JSON object with status ok.</user><assistant>{\"status\":\"ok\"}</assistant>"}

@@ -1,0 +1,20 @@
+[model]
+vocab_size = 256
+tokenizer_vocab_size = 8192
+context_length = 256
+embedding_dim = 384
+num_layers = 6
+num_heads = 6
+dropout = 0.1
+
+[train]
+batch_size = 8
+max_steps = 300
+learning_rate = 0.0003
+weight_decay = 0.01
+eval_interval = 50
+checkpoint_path = "research/tiny-core/checkpoints/tiny_core.pt"
+
+[data]
+seed_corpus_path = "research/tiny-core/data/seed_traces.jsonl"
+sequence_length = 256

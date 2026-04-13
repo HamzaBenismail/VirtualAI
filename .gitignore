@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.vite/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+services/runtime/data/
+services/runtime/.env
+research/tiny-core/.venv/
+coverage/
+services/runtime/.tmp-tests/
